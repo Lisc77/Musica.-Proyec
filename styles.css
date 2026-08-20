@@ -1,0 +1,107 @@
+/*
+  SOLO MÚSICA FM
+  Bootstrap 5 como framework principal.
+  Este archivo únicamente complementa pequeños detalles visuales.
+*/
+
+:root {
+    --morado-oscuro: #6A1B9A;
+    --morado: #8E24AA;
+    --morado-claro: #E1BEE7;
+    --negro: #212121;
+    --blanco: #F5F5F5;
+
+    --bs-primary: #6A1B9A;
+    --bs-primary-rgb: 106, 27, 154;
+
+    --bs-warning: #8E24AA;
+    --bs-warning-rgb: 142, 36, 170;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--blanco);
+    color: var(--negro);
+    overflow-x: hidden;
+}
+
+/* Barra de navegación */
+.navbar {
+    background-color: var(--negro) !important;
+}
+
+/* Botones morados */
+.btn-warning {
+    background-color: var(--morado) !important;
+    border-color: var(--morado) !important;
+    color: white !important;
+}
+
+.btn-warning:hover {
+    background-color: var(--morado-oscuro) !important;
+    border-color: var(--morado-oscuro) !important;
+}
+
+/* Textos morados */
+.text-warning {
+    color: var(--morado) !important;
+}
+
+/* Badges */
+.bg-warning {
+    background-color: var(--morado) !important;
+    color: white !important;
+}
+
+/* Fondo oscuro */
+.bg-dark {
+    background-color: var(--negro) !important;
+}
+
+/* Tarjetas */
+.card {
+    border-radius: 1rem;
+    border: none;
+}
+
+/* Reproductor */
+#btnPlay {
+    background-color: var(--morado) !important;
+    border-color: var(--morado) !important;
+    transition: transform 0.2s ease;
+}
+
+#btnPlay:hover {
+    background-color: var(--morado-oscuro) !important;
+    transform: scale(1.08);
+}
+
+/* Barra del reproductor */
+.progress-bar {
+    background-color: var(--morado) !important;
+}
+
+/* Enlaces */
+a {
+    transition: 0.2s ease;
+}
+
+/* Footer */
+footer {
+    background-color: var(--negro) !important;
+}
+
+/* Botones */
+.btn {
+    border-radius: 0.75rem;
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+    header {
+        min-height: auto;
+    }
+}
